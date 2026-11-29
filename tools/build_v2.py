@@ -27,7 +27,8 @@ OUT = sys.argv[2]
 TMP = tempfile.mkdtemp(prefix='v2_')
 BOX = {'square': (1000, 1000), 'wide': (1000, 562), 'tall': (1000, 1250)}[spec.get('box', 'square')]
 BW, BH = BOX
-Y0 = 490 if BH >= 1000 else 700          # parte superior del vídeo
+Y0 = 490 if BH >= 1000 else 560          # parte superior del vídeo
+SUBY = Y0 + BH - 110 if BH >= 1000 else Y0 + BH + 190   # línea base de subtítulos: dentro del vídeo, o debajo si es panorámico
 X0 = (W - BW) // 2                         # margen lateral: los móviles alargados recortan los bordes
 TFONT = spec.get('title_font', TITLE_FONT)
 
@@ -125,8 +126,8 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Tag,Montserrat,36,{WHITE},{WHITE},{PINK},{PINK},-1,0,0,0,100,100,2,0,3,11,0,8,40,40,{66},1
 Style: H1,{TFONT},{H1FS},{BLACK},{WHITE},{YEL},{YEL},0,0,0,0,100,100,0,0,3,14,0,8,40,40,{H1MV},1
 Style: H2,{TFONT},{H2FS},{WHITE},{WHITE},{BLACK},&H80000000,0,0,0,0,100,100,0,0,1,6,3,8,40,40,{H2MV},1
-Style: Sub,{SUB_FONT},74,{WHITE},{WHITE},{BLACK},&H96000000,0,0,0,0,100,100,0,0,1,7,3,2,60,60,{H-1440},1
-Style: Who,Montserrat,40,{WHITE},{WHITE},{PINK},{PINK},-1,0,0,0,100,100,1,0,3,9,0,2,60,60,{H-1440+118},1
+Style: Sub,{SUB_FONT},74,{WHITE},{WHITE},{BLACK},&H96000000,0,0,0,0,100,100,0,0,1,7,3,2,60,60,{H-SUBY},1
+Style: Who,Montserrat,40,{WHITE},{WHITE},{PINK},{PINK},-1,0,0,0,100,100,1,0,3,9,0,2,60,60,{H-SUBY+118},1
 Style: Note,Montserrat,40,{WHITE},{WHITE},{PINK},{PINK},-1,0,0,0,100,100,0,0,3,11,0,8,60,60,{Y0+34},1
 Style: Cred,Montserrat,28,&H30FFFFFF,{WHITE},{BLACK},{BLACK},-1,0,0,0,100,100,0,0,1,2,0,2,40,40,{H-Y0-BH-70},1
 Style: Brand,{TFONT},128,{PINK},{WHITE},{CYAN},&H00000000,0,0,0,0,100,100,2,0,1,5,0,5,40,40,0,1
