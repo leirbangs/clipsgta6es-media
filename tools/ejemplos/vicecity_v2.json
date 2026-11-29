@@ -1,0 +1,76 @@
+{
+ "tag": "EASTER EGG",
+ "hook1": "PORTAL SECRETO EN GTA 6",
+ "hook2": "TE LLEVA AL VICE CITY DE PS2",
+ "cta1": "¿LO SABÍAS?",
+ "cta2": "Síguenos para más secretos de GTA 6",
+ "outro_sec": 2.6,
+ "parts": [
+  {
+   "src": "RUTA/media/raw/EX_MemeioYT_vicecity_portal.mp4",
+   "ss": 12.0,
+   "ee": 28.0,
+   "credit": "Descubierto por MemeioYT · vía @DiscussingFilm",
+   "crop": "720:720:280:0"
+  },
+  {
+   "src": "RUTA/media/raw/EX_MemeioYT_vicecity_portal.mp4",
+   "ss": 31.0,
+   "ee": 50.0,
+   "credit": "Descubierto por MemeioYT · vía @DiscussingFilm",
+   "crop": "720:720:280:0"
+  },
+  {
+   "src": "RUTA/media/raw/EX_MemeioYT_vicecity_portal.mp4",
+   "ss": 66.0,
+   "ee": 72.0,
+   "credit": "Descubierto por MemeioYT · vía @DiscussingFilm",
+   "crop": "720:720:280:0"
+  }
+ ],
+ "subs": [
+  [
+   0.0,
+   5.0,
+   "En Leonida hay un portal secreto escondido..."
+  ],
+  [
+   5.0,
+   10.5,
+   "Para abrirlo hay que activar 12 subestaciones eléctricas del mapa"
+  ],
+  [
+   10.5,
+   16.0,
+   "Y al cruzarlo..."
+  ],
+  [
+   16.0,
+   24.0,
+   "...apareces en un club de Vice City con gráficos de PS2"
+  ],
+  [
+   24.0,
+   35.0,
+   "Polígonos, texturas y luces como en el juego de 2002"
+  ],
+  [
+   35.0,
+   41.0,
+   "Rockstar homenajeando a su propio juego 24 años después"
+  ]
+ ],
+ "notes": [
+  [
+   0.2,
+   10.5,
+   "Lo descubrió el creador MemeioYT"
+  ],
+  [
+   24.0,
+   35.0,
+   "Además te da una camisa y una moto de recompensa"
+  ]
+ ],
+ "box": "square"
+}
